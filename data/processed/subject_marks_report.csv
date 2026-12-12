@@ -1,0 +1,121 @@
+student_id,student_name,class_name,roll_no,gender,exam_term,subject,raw_marks,marks_cleaned,max_marks,mark_status,subject_pass_status,is_absent,is_missing,is_invalid,is_zero_score
+S101,Aarav Sharma,10-A,1,Male,Term-1,Computer Science,96,96.0,100.0,Valid,Pass,False,False,False,False
+S101,Aarav Sharma,10-A,1,Male,Term-1,English,88,88.0,100.0,Valid,Pass,False,False,False,False
+S101,Aarav Sharma,10-A,1,Male,Term-1,Mathematics,95,95.0,100.0,Valid,Pass,False,False,False,False
+S101,Aarav Sharma,10-A,1,Male,Term-1,Science,92,92.0,100.0,Valid,Pass,False,False,False,False
+S101,Aarav Sharma,10-A,1,Male,Term-1,Social Studies,89,89.0,100.0,Valid,Pass,False,False,False,False
+S102,Ananya Verma,10-A,2,Female,Term-1,Computer Science,93,93.0,100.0,Valid,Pass,False,False,False,False
+S102,Ananya Verma,10-A,2,Female,Term-1,English,90,90.0,100.0,Valid,Pass,False,False,False,False
+S102,Ananya Verma,10-A,2,Female,Term-1,Mathematics,91,91.0,100.0,Valid,Pass,False,False,False,False
+S102,Ananya Verma,10-A,2,Female,Term-1,Science,94,94.0,100.0,Valid,Pass,False,False,False,False
+S102,Ananya Verma,10-A,2,Female,Term-1,Social Studies,92,92.0,100.0,Valid,Pass,False,False,False,False
+S103,Rohan Mehta,10-A,3,Male,Term-1,Computer Science,85,85.0,100.0,Valid,Pass,False,False,False,False
+S103,Rohan Mehta,10-A,3,Male,Term-1,English,75,75.0,100.0,Valid,Pass,False,False,False,False
+S103,Rohan Mehta,10-A,3,Male,Term-1,Mathematics,78,78.0,100.0,Valid,Pass,False,False,False,False
+S103,Rohan Mehta,10-A,3,Male,Term-1,Science,82,82.0,100.0,Valid,Pass,False,False,False,False
+S103,Rohan Mehta,10-A,3,Male,Term-1,Social Studies,80,80.0,100.0,Valid,Pass,False,False,False,False
+S104,Priya Nair,10-A,4,Female,Term-1,Computer Science,81,81.0,100.0,Valid,Pass,False,False,False,False
+S104,Priya Nair,10-A,4,Female,Term-1,English,86,86.0,100.0,Valid,Pass,False,False,False,False
+S104,Priya Nair,10-A,4,Female,Term-1,Mathematics,84,84.0,100.0,Valid,Pass,False,False,False,False
+S104,Priya Nair,10-A,4,Female,Term-1,Science,79,79.0,100.0,Valid,Pass,False,False,False,False
+S104,Priya Nair,10-A,4,Female,Term-1,Social Studies,70,70.0,100.0,Valid,Pass,False,False,False,False
+S105,Kabir Malhotra,10-A,5,Male,Term-1,Computer Science,72,72.0,100.0,Valid,Pass,False,False,False,False
+S105,Kabir Malhotra,10-A,5,Male,Term-1,English,58,58.0,100.0,Valid,Pass,False,False,False,False
+S105,Kabir Malhotra,10-A,5,Male,Term-1,Mathematics,65,65.0,100.0,Valid,Pass,False,False,False,False
+S105,Kabir Malhotra,10-A,5,Male,Term-1,Science,60,60.0,100.0,Valid,Pass,False,False,False,False
+S105,Kabir Malhotra,10-A,5,Male,Term-1,Social Studies,65,65.0,100.0,Valid,Pass,False,False,False,False
+S106,Sneha Iyer,10-A,6,Female,Term-1,Computer Science,89,89.0,100.0,Valid,Pass,False,False,False,False
+S106,Sneha Iyer,10-A,6,Female,Term-1,English,91,91.0,100.0,Valid,Pass,False,False,False,False
+S106,Sneha Iyer,10-A,6,Female,Term-1,Mathematics,88,88.0,100.0,Valid,Pass,False,False,False,False
+S106,Sneha Iyer,10-A,6,Female,Term-1,Science,85,85.0,100.0,Valid,Pass,False,False,False,False
+S106,Sneha Iyer,10-A,6,Female,Term-1,Social Studies,87,87.0,100.0,Valid,Pass,False,False,False,False
+S107,Vikram Joshi,10-A,7,Male,Term-1,Computer Science,48,48.0,100.0,Valid,Pass,False,False,False,False
+S107,Vikram Joshi,10-A,7,Male,Term-1,English,51,51.0,100.0,Valid,Pass,False,False,False,False
+S107,Vikram Joshi,10-A,7,Male,Term-1,Mathematics,42,42.0,100.0,Valid,Pass,False,False,False,False
+S107,Vikram Joshi,10-A,7,Male,Term-1,Science,AB,,100.0,Absent,Absent,True,False,False,False
+S107,Vikram Joshi,10-A,7,Male,Term-1,Social Studies,45,45.0,100.0,Valid,Pass,False,False,False,False
+S108,Diya Kulkarni,10-A,8,Female,Term-1,Computer Science,78,78.0,100.0,Valid,Pass,False,False,False,False
+S108,Diya Kulkarni,10-A,8,Female,Term-1,English,80,80.0,100.0,Valid,Pass,False,False,False,False
+S108,Diya Kulkarni,10-A,8,Female,Term-1,Mathematics,74,74.0,100.0,Valid,Pass,False,False,False,False
+S108,Diya Kulkarni,10-A,8,Female,Term-1,Science,76,76.0,100.0,Valid,Pass,False,False,False,False
+S108,Diya Kulkarni,10-A,8,Female,Term-1,Social Studies,72,72.0,100.0,Valid,Pass,False,False,False,False
+S109,Arjun Kapoor,10-A,9,Male,Term-1,Computer Science,74,74.0,100.0,Valid,Pass,False,False,False,False
+S109,Arjun Kapoor,10-A,9,Male,Term-1,English,71,71.0,100.0,Valid,Pass,False,False,False,False
+S109,Arjun Kapoor,10-A,9,Male,Term-1,Mathematics,108,,100.0,Invalid,Incomplete,False,False,True,False
+S109,Arjun Kapoor,10-A,9,Male,Term-1,Science,68,68.0,100.0,Valid,Pass,False,False,False,False
+S109,Arjun Kapoor,10-A,9,Male,Term-1,Social Studies,69,69.0,100.0,Valid,Pass,False,False,False,False
+S110,Meera Reddy,10-A,10,Female,Term-1,Computer Science,90,90.0,100.0,Valid,Pass,False,False,False,False
+S110,Meera Reddy,10-A,10,Female,Term-1,English,85,85.0,100.0,Valid,Pass,False,False,False,False
+S110,Meera Reddy,10-A,10,Female,Term-1,Mathematics,89,89.0,100.0,Valid,Pass,False,False,False,False
+S110,Meera Reddy,10-A,10,Female,Term-1,Science,91,91.0,100.0,Valid,Pass,False,False,False,False
+S110,Meera Reddy,10-A,10,Female,Term-1,Social Studies,85,85.0,100.0,Valid,Pass,False,False,False,False
+S111,Siddharth Rao,10-A,11,Male,Term-1,Computer Science,58,58.0,100.0,Valid,Pass,False,False,False,False
+S111,Siddharth Rao,10-A,11,Male,Term-1,English,62,62.0,100.0,Valid,Pass,False,False,False,False
+S111,Siddharth Rao,10-A,11,Male,Term-1,Mathematics,55,55.0,100.0,Valid,Pass,False,False,False,False
+S111,Siddharth Rao,10-A,11,Male,Term-1,Science,,,100.0,Missing,Incomplete,False,True,False,False
+S111,Siddharth Rao,10-A,11,Male,Term-1,Social Studies,60,60.0,100.0,Valid,Pass,False,False,False,False
+S112,Neha Choudhary,10-A,12,Female,Term-1,Computer Science,35,35.0,100.0,Valid,Fail,False,False,False,False
+S112,Neha Choudhary,10-A,12,Female,Term-1,English,38,38.0,100.0,Valid,Fail,False,False,False,False
+S112,Neha Choudhary,10-A,12,Female,Term-1,Mathematics,32,32.0,100.0,Valid,Fail,False,False,False,False
+S112,Neha Choudhary,10-A,12,Female,Term-1,Science,28,28.0,100.0,Valid,Fail,False,False,False,False
+S112,Neha Choudhary,10-A,12,Female,Term-1,Social Studies,30,30.0,100.0,Valid,Fail,False,False,False,False
+S113,Aditya Singh,10-B,1,Male,Term-1,Computer Science,92,92.0,100.0,Valid,Pass,False,False,False,False
+S113,Aditya Singh,10-B,1,Male,Term-1,English,84,84.0,100.0,Valid,Pass,False,False,False,False
+S113,Aditya Singh,10-B,1,Male,Term-1,Mathematics,90,90.0,100.0,Valid,Pass,False,False,False,False
+S113,Aditya Singh,10-B,1,Male,Term-1,Science,88,88.0,100.0,Valid,Pass,False,False,False,False
+S113,Aditya Singh,10-B,1,Male,Term-1,Social Studies,86,86.0,100.0,Valid,Pass,False,False,False,False
+S114,Ishita Banerjee,10-B,2,Female,Term-1,Computer Science,85,85.0,100.0,Valid,Pass,False,False,False,False
+S114,Ishita Banerjee,10-B,2,Female,Term-1,English,75,75.0,100.0,Valid,Pass,False,False,False,False
+S114,Ishita Banerjee,10-B,2,Female,Term-1,Mathematics,78,78.0,100.0,Valid,Pass,False,False,False,False
+S114,Ishita Banerjee,10-B,2,Female,Term-1,Science,82,82.0,100.0,Valid,Pass,False,False,False,False
+S114,Ishita Banerjee,10-B,2,Female,Term-1,Social Studies,80,80.0,100.0,Valid,Pass,False,False,False,False
+S115,Karan Patel,10-B,3,Male,Term-1,Computer Science,70,70.0,100.0,Valid,Pass,False,False,False,False
+S115,Karan Patel,10-B,3,Male,Term-1,English,61,61.0,100.0,Valid,Pass,False,False,False,False
+S115,Karan Patel,10-B,3,Male,Term-1,Mathematics,64,64.0,100.0,Valid,Pass,False,False,False,False
+S115,Karan Patel,10-B,3,Male,Term-1,Science,67,67.0,100.0,Valid,Pass,False,False,False,False
+S115,Karan Patel,10-B,3,Male,Term-1,Social Studies,63,63.0,100.0,Valid,Pass,False,False,False,False
+S116,Pooja Deshmukh,10-B,4,Female,Term-1,Computer Science,97,97.0,100.0,Valid,Pass,False,False,False,False
+S116,Pooja Deshmukh,10-B,4,Female,Term-1,English,92,92.0,100.0,Valid,Pass,False,False,False,False
+S116,Pooja Deshmukh,10-B,4,Female,Term-1,Mathematics,94,94.0,100.0,Valid,Pass,False,False,False,False
+S116,Pooja Deshmukh,10-B,4,Female,Term-1,Science,95,95.0,100.0,Valid,Pass,False,False,False,False
+S116,Pooja Deshmukh,10-B,4,Female,Term-1,Social Studies,91,91.0,100.0,Valid,Pass,False,False,False,False
+S117,Rahul Gupta,10-B,5,Male,Term-1,Computer Science,50,50.0,100.0,Valid,Pass,False,False,False,False
+S117,Rahul Gupta,10-B,5,Male,Term-1,English,ab,,100.0,Absent,Absent,True,False,False,False
+S117,Rahul Gupta,10-B,5,Male,Term-1,Mathematics,48,48.0,100.0,Valid,Pass,False,False,False,False
+S117,Rahul Gupta,10-B,5,Male,Term-1,Science,44,44.0,100.0,Valid,Pass,False,False,False,False
+S117,Rahul Gupta,10-B,5,Male,Term-1,Social Studies,46,46.0,100.0,Valid,Pass,False,False,False,False
+S118,Tanvi Agarwal,10-B,6,Female,Term-1,Computer Science,86,86.0,100.0,Valid,Pass,False,False,False,False
+S118,Tanvi Agarwal,10-B,6,Female,Term-1,English,84,84.0,100.0,Valid,Pass,False,False,False,False
+S118,Tanvi Agarwal,10-B,6,Female,Term-1,Mathematics,81,81.0,100.0,Valid,Pass,False,False,False,False
+S118,Tanvi Agarwal,10-B,6,Female,Term-1,Science,79,79.0,100.0,Valid,Pass,False,False,False,False
+S118,Tanvi Agarwal,10-B,6,Female,Term-1,Social Studies,82,82.0,100.0,Valid,Pass,False,False,False,False
+S119,Nikhil Tiwari,10-B,7,Male,Term-1,Computer Science,0,0.0,100.0,Valid,Fail,False,False,False,True
+S119,Nikhil Tiwari,10-B,7,Male,Term-1,English,40,40.0,100.0,Valid,Pass,False,False,False,False
+S119,Nikhil Tiwari,10-B,7,Male,Term-1,Mathematics,36,36.0,100.0,Valid,Fail,False,False,False,False
+S119,Nikhil Tiwari,10-B,7,Male,Term-1,Science,31,31.0,100.0,Valid,Fail,False,False,False,False
+S119,Nikhil Tiwari,10-B,7,Male,Term-1,Social Studies,33,33.0,100.0,Valid,Fail,False,False,False,False
+S120,Riya Chatterjee,10-B,8,Female,Term-1,Computer Science,115,,100.0,Invalid,Incomplete,False,False,True,False
+S120,Riya Chatterjee,10-B,8,Female,Term-1,English,77,77.0,100.0,Valid,Pass,False,False,False,False
+S120,Riya Chatterjee,10-B,8,Female,Term-1,Mathematics,73,73.0,100.0,Valid,Pass,False,False,False,False
+S120,Riya Chatterjee,10-B,8,Female,Term-1,Science,75,75.0,100.0,Valid,Pass,False,False,False,False
+S120,Riya Chatterjee,10-B,8,Female,Term-1,Social Studies,71,71.0,100.0,Valid,Pass,False,False,False,False
+S121,Devansh Mishra,10-B,9,Male,Term-1,Computer Science,62,62.0,100.0,Valid,Pass,False,False,False,False
+S121,Devansh Mishra,10-B,9,Male,Term-1,English,66,66.0,100.0,Valid,Pass,False,False,False,False
+S121,Devansh Mishra,10-B,9,Male,Term-1,Mathematics,59,59.0,100.0,Valid,Pass,False,False,False,False
+S121,Devansh Mishra,10-B,9,Male,Term-1,Science,63,63.0,100.0,Valid,Pass,False,False,False,False
+S121,Devansh Mishra,10-B,9,Male,Term-1,Social Studies,60,60.0,100.0,Valid,Pass,False,False,False,False
+S122,Kavya Menon,10-B,10,Female,Term-1,Computer Science,91,91.0,100.0,Valid,Pass,False,False,False,False
+S122,Kavya Menon,10-B,10,Female,Term-1,English,89,89.0,100.0,Valid,Pass,False,False,False,False
+S122,Kavya Menon,10-B,10,Female,Term-1,Mathematics,87,87.0,100.0,Valid,Pass,False,False,False,False
+S122,Kavya Menon,10-B,10,Female,Term-1,Science,84,84.0,100.0,Valid,Pass,False,False,False,False
+S122,Kavya Menon,10-B,10,Female,Term-1,Social Studies,85,85.0,100.0,Valid,Pass,False,False,False,False
+S123,Harsh Vardhan,10-B,11,Male,Term-1,Computer Science,54,54.0,100.0,Valid,Pass,False,False,False,False
+S123,Harsh Vardhan,10-B,11,Male,Term-1,English,55,55.0,100.0,Valid,Pass,False,False,False,False
+S123,Harsh Vardhan,10-B,11,Male,Term-1,Mathematics,52,52.0,100.0,Valid,Pass,False,False,False,False
+S123,Harsh Vardhan,10-B,11,Male,Term-1,Science,49,49.0,100.0,Valid,Pass,False,False,False,False
+S123,Harsh Vardhan,10-B,11,Male,Term-1,Social Studies,,,100.0,Missing,Incomplete,False,True,False,False
+S124,Simran Kaur,10-B,12,Female,Term-1,Computer Science,72,72.0,100.0,Valid,Pass,False,False,False,False
+S124,Simran Kaur,10-B,12,Female,Term-1,English,74,74.0,100.0,Valid,Pass,False,False,False,False
+S124,Simran Kaur,10-B,12,Female,Term-1,Mathematics,70,70.0,100.0,Valid,Pass,False,False,False,False
+S124,Simran Kaur,10-B,12,Female,Term-1,Science,68,68.0,100.0,Valid,Pass,False,False,False,False
+S124,Simran Kaur,10-B,12,Female,Term-1,Social Studies,66,66.0,100.0,Valid,Pass,False,False,False,False

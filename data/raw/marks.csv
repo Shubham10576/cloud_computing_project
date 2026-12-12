@@ -1,0 +1,122 @@
+student_id,subject,marks_obtained,max_marks,exam_term
+S101,Mathematics,95,100,Term-1
+S101,Science,92,100,Term-1
+S101,English,88,100,Term-1
+S101,Computer Science,96,100,Term-1
+S101,Social Studies,89,100,Term-1
+S102,Mathematics,91,100,Term-1
+S102,Science,94,100,Term-1
+S102,English,90,100,Term-1
+S102,Computer Science,93,100,Term-1
+S102,Social Studies,92,100,Term-1
+S103,Mathematics,78,100,Term-1
+S103,Science,82,100,Term-1
+S103,English,75,100,Term-1
+S103,Computer Science,85,100,Term-1
+S103,Social Studies,80,100,Term-1
+s103,mathematics,78,100,Term-1
+S104,Mathematics,84,100,Term-1
+S104,Science,79,100,Term-1
+S104,English,86,100,Term-1
+S104,Computer Science,81,100,Term-1
+S104,Social Studies,70,100,Term-1
+S105,Mathematics,65,100,Term-1
+S105,Science,60,100,Term-1
+S105,English,58,100,Term-1
+S105,Computer Science,72,100,Term-1
+S105,Social Studies,65,100,Term-1
+S106,Mathematics,88,100,Term-1
+S106,Science,85,100,Term-1
+S106,English,91,100,Term-1
+S106,Computer Science,89,100,Term-1
+S106,Social Studies,87,100,Term-1
+S107,Mathematics,42,100,Term-1
+S107,Science,AB,100,Term-1
+S107,English,51,100,Term-1
+S107,Computer Science,48,100,Term-1
+S107,Social Studies,45,100,Term-1
+S108,Mathematics,74,100,Term-1
+S108,Science,76,100,Term-1
+S108,English,80,100,Term-1
+S108,Computer Science,78,100,Term-1
+S108,Social Studies,72,100,Term-1
+S109,Mathematics,108,100,Term-1
+S109,Science,68,100,Term-1
+S109,English,71,100,Term-1
+S109,Computer Science,74,100,Term-1
+S109,Social Studies,69,100,Term-1
+S110,Mathematics,89,100,Term-1
+S110,Science,91,100,Term-1
+S110,English,85,100,Term-1
+S110,Computer Science,90,100,Term-1
+S110,Social Studies,85,100,Term-1
+S111,Mathematics,55,100,Term-1
+S111,Science,,100,Term-1
+S111,English,62,100,Term-1
+S111,Computer Science,58,100,Term-1
+S111,Social Studies,60,100,Term-1
+S112,Mathematics,32,100,Term-1
+S112,Science,28,100,Term-1
+S112,English,38,100,Term-1
+S112,Computer Science,35,100,Term-1
+S112,Social Studies,30,100,Term-1
+S113,Mathematics,90,100,Term-1
+S113,Science,88,100,Term-1
+S113,English,84,100,Term-1
+S113,Computer Science,92,100,Term-1
+S113,Social Studies,86,100,Term-1
+S114,Mathematics,78,100,Term-1
+S114,Science,82,100,Term-1
+S114,English,75,100,Term-1
+S114,Computer Science,85,100,Term-1
+S114,Social Studies,80,100,Term-1
+S115,Mathematics,64,100,Term-1
+S115,Science,67,100,Term-1
+S115,English,61,100,Term-1
+S115,Computer Science,70,100,Term-1
+S115,Social Studies,63,100,Term-1
+S116,Mathematics,94,100,Term-1
+S116,Science,95,100,Term-1
+S116,English,92,100,Term-1
+S116,Computer Science,97,100,Term-1
+S116,Social Studies,91,100,Term-1
+S117,Mathematics,48,100,Term-1
+S117,Science,44,100,Term-1
+S117,English,ab,100,Term-1
+S117,Computer Science,50,100,Term-1
+S117,Social Studies,46,100,Term-1
+S118,Mathematics,81,100,Term-1
+S118,Science,79,100,Term-1
+S118,English,84,100,Term-1
+S118,Computer Science,86,100,Term-1
+S118,Social Studies,82,100,Term-1
+S119,Mathematics,36,100,Term-1
+S119,Science,31,100,Term-1
+S119,English,40,100,Term-1
+S119,Computer Science,0,100,Term-1
+S119,Social Studies,33,100,Term-1
+S120,Mathematics,73,100,Term-1
+S120,Science,75,100,Term-1
+S120,English,77,100,Term-1
+S120,Computer Science,115,100,Term-1
+S120,Social Studies,71,100,Term-1
+S121,Mathematics,59,100,Term-1
+S121,Science,63,100,Term-1
+S121,English,66,100,Term-1
+S121,Computer Science,62,100,Term-1
+S121,Social Studies,60,100,Term-1
+S122,Mathematics,87,100,Term-1
+S122,Science,84,100,Term-1
+S122,English,89,100,Term-1
+S122,Computer Science,91,100,Term-1
+S122,Social Studies,85,100,Term-1
+S123,Mathematics,52,100,Term-1
+S123,Science,49,100,Term-1
+S123,English,55,100,Term-1
+S123,Computer Science,54,100,Term-1
+S124,Mathematics,70,100,Term-1
+S124,Science,68,100,Term-1
+S124,English,74,100,Term-1
+S124,Computer Science,72,100,Term-1
+S124,Social Studies,66,100,Term-1
+S116,Science,95,100,Term-1
