@@ -1,0 +1,11 @@
+{
+  "status": "ok",
+  "service": "student-performance-attendance-dashboard",
+  "frontend_url": "https://shubham10576.github.io/cloud_computing_project/docs/",
+  "datasets": [
+    "data/final_student_report.csv",
+    "data/class_kpis.csv",
+    "data/subject_summary.csv",
+    "data/subject_marks_report.csv"
+  ]
+}
