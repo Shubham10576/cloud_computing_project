@@ -1,0 +1,25 @@
+student_id,student_name,class_name,roll_no,gender,total_marks,max_possible_marks,average_marks,grade,overall_rank,class_rank,pass_status,is_pass,total_classes,classes_attended,attendance_pct,attendance_status,below_75_attendance,is_attendance_missing,subjects_expected,subjects_valid,absent_count,missing_count,invalid_count,zero_score_count,failed_subjects_count,record_completeness,needs_attention,attention_reason
+S116,Pooja Deshmukh,10-B,4,Female,469.0,500.0,93.8,A+,1,1,Pass,True,120,117.0,97.5,Normal,False,False,5,5,0,0,0,0,0,Complete,False,None
+S101,Aarav Sharma,10-A,1,Male,460.0,500.0,92.0,A+,2,1,Pass,True,120,116.0,96.67,Normal,False,False,5,5,0,0,0,0,0,Complete,False,None
+S102,Ananya Verma,10-A,2,Female,460.0,500.0,92.0,A+,2,1,Pass,True,120,118.0,98.33,Normal,False,False,5,5,0,0,0,0,0,Complete,False,None
+S106,Sneha Iyer,10-A,6,Female,440.0,500.0,88.0,A,4,3,Pass,True,120,112.0,93.33,Normal,False,False,5,5,0,0,0,0,0,Complete,False,None
+S110,Meera Reddy,10-A,10,Female,440.0,500.0,88.0,A,4,3,Pass,True,120,114.0,95.0,Normal,False,False,5,5,0,0,0,0,0,Complete,False,None
+S113,Aditya Singh,10-B,1,Male,440.0,500.0,88.0,A,4,2,Pass,True,120,110.0,91.67,Normal,False,False,5,5,0,0,0,0,0,Complete,False,None
+S122,Kavya Menon,10-B,10,Female,436.0,500.0,87.2,A,7,3,Pass,True,120,111.0,92.5,Normal,False,False,5,5,0,0,0,0,0,Complete,False,None
+S118,Tanvi Agarwal,10-B,6,Female,412.0,500.0,82.4,A,8,4,Pass,True,120,108.0,90.0,Normal,False,False,5,5,0,0,0,0,0,Complete,False,None
+S103,Rohan Mehta,10-A,3,Male,400.0,500.0,80.0,A,9,5,Pass,True,120,104.0,86.67,Normal,False,False,5,5,0,0,0,0,0,Complete,False,None
+S104,Priya Nair,10-A,4,Female,400.0,500.0,80.0,A,9,5,Pass,True,120,98.0,81.67,Normal,False,False,5,5,0,0,0,0,0,Complete,False,None
+S114,Ishita Banerjee,10-B,2,Female,400.0,500.0,80.0,A,9,5,Pass,True,120,106.0,88.33,Normal,False,False,5,5,0,0,0,0,0,Complete,False,None
+S108,Diya Kulkarni,10-A,8,Female,380.0,500.0,76.0,B+,12,7,Pass,True,120,102.0,85.0,Normal,False,False,5,5,0,0,0,0,0,Complete,False,None
+S120,Riya Chatterjee,10-B,8,Female,296.0,400.0,74.0,B+,13,6,Incomplete,False,120,95.0,79.17,Normal,False,False,5,4,0,0,1,0,0,Incomplete,True,Incomplete Marks Record; Invalid Marks Detected
+S109,Arjun Kapoor,10-A,9,Male,282.0,400.0,70.5,B+,14,8,Incomplete,False,120,96.0,80.0,Normal,False,False,5,4,0,0,1,0,0,Incomplete,True,Incomplete Marks Record; Invalid Marks Detected
+S124,Simran Kaur,10-B,12,Female,350.0,500.0,70.0,B+,15,7,Pass,True,120,94.0,78.33,Normal,False,False,5,5,0,0,0,0,0,Complete,False,None
+S115,Karan Patel,10-B,3,Male,325.0,500.0,65.0,B,16,8,Pass,True,120,92.0,76.67,Normal,False,False,5,5,0,0,0,0,0,Complete,False,None
+S105,Kabir Malhotra,10-A,5,Male,320.0,500.0,64.0,B,17,9,Pass,True,120,86.0,71.67,Low Attendance,True,False,5,5,0,0,0,0,0,Complete,True,Low Attendance (<75%)
+S121,Devansh Mishra,10-B,9,Male,310.0,500.0,62.0,B,18,9,Pass,True,120,88.0,73.33,Low Attendance,True,False,5,5,0,0,0,0,0,Complete,True,Low Attendance (<75%)
+S111,Siddharth Rao,10-A,11,Male,235.0,400.0,58.75,C,19,10,Incomplete,False,120,84.0,70.0,Low Attendance,True,False,5,4,0,1,0,0,0,Incomplete,True,Incomplete Marks Record; Low Attendance (<75%)
+S123,Harsh Vardhan,10-B,11,Male,210.0,400.0,52.5,C,20,10,Incomplete,False,120,,,Missing,False,True,5,4,0,1,0,0,0,Incomplete,True,Incomplete Marks Record; Missing/Invalid Attendance
+S117,Rahul Gupta,10-B,5,Male,188.0,400.0,47.0,D,21,11,Fail,False,120,76.0,63.33,Low Attendance,True,False,5,4,1,0,0,0,0,Incomplete,True,Failed Exam Criteria; Low Average (<50%); Low Attendance (<75%); Absent in Exam
+S107,Vikram Joshi,10-A,7,Male,186.0,400.0,46.5,D,22,11,Fail,False,120,78.0,65.0,Low Attendance,True,False,5,4,1,0,0,0,0,Incomplete,True,Failed Exam Criteria; Low Average (<50%); Low Attendance (<75%); Absent in Exam
+S112,Neha Choudhary,10-A,12,Female,163.0,500.0,32.6,F,23,12,Fail,False,120,66.0,55.0,Low Attendance,True,False,5,5,0,0,0,0,5,Complete,True,Failed Exam Criteria; Low Average (<50%); Low Attendance (<75%)
+S119,Nikhil Tiwari,10-B,7,Male,140.0,500.0,28.0,F,24,12,Fail,False,120,64.0,53.33,Low Attendance,True,False,5,5,0,0,0,1,4,Complete,True,Failed Exam Criteria; Low Average (<50%); Low Attendance (<75%)

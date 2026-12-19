@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Performance &amp; Attendance Dashboard</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Dashboard Filters">
+      <div class="sidebar-header">
+        <div class="brand-badge">Education Analytics</div>
+        <h2>Dashboard Filters</h2>
+        <p class="sidebar-subtitle">Filter classes, students, and academic risk status.</p>
+      </div>
+
+      <div class="filter-group">
+        <label class="filter-label">Select Class</label>
+        <div id="classFilters" class="chip-group"></div>
+      </div>
+
+      <div class="filter-group">
+        <label class="filter-label" for="statusFilter">Academic Status</label>
+        <select id="statusFilter" class="select-input">
+          <option value="all">All Students</option>
+          <option value="Pass">Pass</option>
+          <option value="Fail">Fail</option>
+          <option value="Incomplete">Incomplete</option>
+          <option value="attention">Needs Attention</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label class="filter-label" for="studentSearch">Search Student</label>
+        <input
+          id="studentSearch"
+          type="search"
+          class="text-input"
+          placeholder="Name or ID (e.g. Aarav, S101)"
+          autocomplete="off"
+        />
+      </div>
+
+      <div class="filter-group">
+        <div class="filter-label-row">
+          <label class="filter-label">Students</label>
+          <button id="toggleAllStudentsBtn" type="button" class="text-link-btn">Select All</button>
+        </div>
+        <div id="studentChecklist" class="student-checklist"></div>
+      </div>
+
+      <div class="sidebar-actions">
+        <button id="resetFiltersBtn" type="button" class="btn btn-secondary">Reset Filters</button>
+        <button id="downloadCsvBtn" type="button" class="btn btn-primary">Download Filtered CSV</button>
+      </div>
+
+      <div class="sidebar-footer">
+        <p>Static frontend powered by pre-processed pipeline CSVs.</p>
+        <a
+          href="https://github.com/Shubham10576/cloud_computing_project"
+          target="_blank"
+          rel="noopener noreferrer"
+        >View GitHub Repository</a>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="page-header">
+        <div>
+          <h1>Student Performance &amp; Attendance Dashboard</h1>
+          <p class="page-subtitle">Academic Performance | Attendance Monitoring | Student Analytics</p>
+        </div>
+        <div id="datasetBadge" class="dataset-pill">Loading dataset...</div>
+      </header>
+
+      <div id="errorBanner" class="alert alert-error hidden" role="alert"></div>
+
+      <section class="section" aria-labelledby="kpi-heading">
+        <h2 id="kpi-heading" class="section-title">Key Performance Indicators</h2>
+        <div class="kpi-grid">
+          <article class="kpi-card">
+            <span class="kpi-label">Total Students</span>
+            <strong id="kpiTotalStudents" class="kpi-value">--</strong>
+            <span id="kpiTotalHint" class="kpi-hint">Across selected classes</span>
+          </article>
+          <article class="kpi-card">
+            <span class="kpi-label">Average Marks</span>
+            <strong id="kpiAvgMarks" class="kpi-value">--</strong>
+            <span class="kpi-hint">Mean overall percentage</span>
+          </article>
+          <article class="kpi-card">
+            <span class="kpi-label">Average Attendance</span>
+            <strong id="kpiAvgAttendance" class="kpi-value">--</strong>
+            <span class="kpi-hint">Target threshold: 75.00%</span>
+          </article>
+          <article class="kpi-card">
+            <span class="kpi-label">Pass Students</span>
+            <strong id="kpiPassStudents" class="kpi-value">--</strong>
+            <span id="kpiPassRateHint" class="kpi-hint">Completed &amp; passed</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section charts-two-col" aria-label="Class and Subject Performance">
+        <article class="panel">
+          <div class="panel-header">
+            <h3>Class-wise Performance</h3>
+            <span class="panel-meta">Average Marks (%)</span>
+          </div>
+          <div id="classChart" class="chart-container"></div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-header">
+            <h3>Subject-wise Performance</h3>
+            <span class="panel-meta">Average Marks (%)</span>
+          </div>
+          <div id="subjectChart" class="chart-container"></div>
+        </article>
+      </section>
+
+      <section class="section" aria-label="Attendance Analysis">
+        <article class="panel">
+          <div class="panel-header">
+            <h3>Attendance Analysis</h3>
+            <span class="panel-meta">Class Average Attendance (%) · 75% Threshold</span>
+          </div>
+          <div id="attendanceChart" class="chart-container"></div>
+        </article>
+      </section>
+
+      <section class="section" aria-labelledby="top-students-heading">
+        <article class="panel">
+          <div class="panel-header">
+            <h3 id="top-students-heading">Top Performing Students</h3>
+            <span class="panel-meta">Top 10 by Average Marks</span>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Rank</th>
+                  <th>Student ID</th>
+                  <th>Name</th>
+                  <th>Class</th>
+                  <th class="num">Total Marks</th>
+                  <th class="num">Average (%)</th>
+                  <th>Grade</th>
+                </tr>
+              </thead>
+              <tbody id="topStudentsBody"></tbody>
+            </table>
+          </div>
+        </article>
+      </section>
+
+      <section class="section" aria-labelledby="alerts-heading">
+        <article class="panel">
+          <div class="panel-header">
+            <h3 id="alerts-heading">Attendance Alerts</h3>
+            <span class="panel-meta">Below 75% or Missing</span>
+          </div>
+          <div id="attendanceAlertBanner" class="alert"></div>
+          <div id="attendanceAlertsWrap" class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Student ID</th>
+                  <th>Name</th>
+                  <th>Class</th>
+                  <th class="num">Attendance (%)</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="attendanceAlertsBody"></tbody>
+            </table>
+          </div>
+        </article>
+      </section>
+
+      <section class="section" aria-labelledby="full-report-heading">
+        <article class="panel">
+          <div class="panel-header">
+            <h3 id="full-report-heading">Complete Student Report</h3>
+            <div class="panel-controls">
+              <label class="sort-label" for="sortSelect">Sort by:</label>
+              <select id="sortSelect" class="select-input select-compact">
+                <option value="overall_rank:asc">Rank (Best First)</option>
+                <option value="average_marks:desc">Average Marks (High to Low)</option>
+                <option value="average_marks:asc">Average Marks (Low to High)</option>
+                <option value="attendance_pct:asc">Attendance (Low to High)</option>
+                <option value="student_name:asc">Student Name (A-Z)</option>
+              </select>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Rank</th>
+                  <th>ID</th>
+                  <th>Student Name</th>
+                  <th>Class</th>
+                  <th class="num">Total</th>
+                  <th class="num">Average</th>
+                  <th>Grade</th>
+                  <th>Result</th>
+                  <th class="num">Attendance</th>
+                  <th>Attention Flag</th>
+                </tr>
+              </thead>
+              <tbody id="fullReportBody"></tbody>
+            </table>
+          </div>
+        </article>
+      </section>
+
+      <footer class="page-footer">
+        Student Performance &amp; Attendance Analytics · Static Dashboard Frontend
+      </footer>
+    </main>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

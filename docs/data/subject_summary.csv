@@ -1,0 +1,6 @@
+subject,total_students,valid_records,absent_count,missing_count,invalid_count,average_marks,median_marks,min_marks,max_marks,std_dev,pass_count,fail_count,pass_percentage
+English,24,23,1,0,0,72.7,75.0,38.0,92.0,16.16,22,1,95.65
+Computer Science,24,23,0,0,1,72.09,78.0,0.0,97.0,23.27,21,2,91.3
+Science,24,22,1,1,0,71.82,77.5,28.0,95.0,19.37,20,2,90.91
+Mathematics,24,23,0,0,1,70.65,74.0,32.0,95.0,19.16,21,2,91.3
+Social Studies,24,23,0,1,0,69.87,71.0,30.0,92.0,17.95,21,2,91.3
