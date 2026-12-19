@@ -4,6 +4,9 @@ from pathlib import Path
 import pandas as pd
 import streamlit as st
 
+from main import run_pipeline
+from src.config import PROCESSED_DATA_DIR, RAW_DATA_DIR
+
 # ==================================================
 # PAGE CONFIGURATION
 # ==================================================
@@ -16,26 +19,33 @@ st.set_page_config(
 )
 
 BASE_DIR = Path(__file__).resolve().parent
-DATA_DIR = BASE_DIR / "Data" / "processed"
+DATA_DIR = PROCESSED_DATA_DIR
+REQUIRED_FILES = {
+    "students": "final_student_report.csv",
+    "classes": "class_kpis.csv",
+    "subjects": "subject_summary.csv",
+    "subject_marks": "subject_marks_report.csv",
+}
 
 
 # ==================================================
 # LOAD DATA
 # ==================================================
 
+def ensure_processed_data() -> None:
+    """Generate processed CSVs automatically if missing and raw CSVs exist."""
+    missing = [name for name in REQUIRED_FILES.values() if not (DATA_DIR / name).exists()]
+    if missing and RAW_DATA_DIR.exists():
+        run_pipeline(raw_dir=RAW_DATA_DIR, processed_dir=DATA_DIR)
+
+
 @st.cache_data
 def load_data():
-
-    files = {
-        "students": "final_student_report.csv",
-        "classes": "class_kpis.csv",
-        "subjects": "subject_summary.csv",
-        "subject_marks": "subject_marks_report.csv"
-    }
+    ensure_processed_data()
 
     data = {}
 
-    for key, filename in files.items():
+    for key, filename in REQUIRED_FILES.items():
 
         path = DATA_DIR / filename
 
@@ -202,6 +212,11 @@ if "student_name" in filtered.columns:
 
 
 st.sidebar.divider()
+
+if st.sidebar.button("🔄 Refresh / Re-run ETL Pipeline", width="stretch"):
+    run_pipeline(raw_dir=RAW_DATA_DIR, processed_dir=DATA_DIR)
+    load_data.clear()
+    st.rerun()
 
 st.sidebar.caption(
     "Use filters to explore student and class performance."
@@ -478,6 +493,13 @@ st.dataframe(
     filtered,
     width="stretch",
     hide_index=True
+)
+
+st.download_button(
+    label="⬇️ Download Filtered Report (CSV)",
+    data=filtered.to_csv(index=False).encode("utf-8"),
+    file_name="filtered_student_report.csv",
+    mime="text/csv",
 )
 
 

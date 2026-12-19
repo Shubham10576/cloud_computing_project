@@ -47,7 +47,7 @@ This project provides an automated solution for data cleaning, analysis, reporti
 ```text
 Student perfomance and attendace dashboard project/
 │
-├── Data/
+├── data/
 │   ├── raw/
 │   │   ├── students.csv
 │   │   ├── marks.csv
@@ -71,16 +71,26 @@ Student perfomance and attendace dashboard project/
 │   ├── analysis_queries.sql
 │   └── grade_procedure.sql
 │
-├── Powerbi/
+├── powerbi/
+│
+├── .streamlit/
+│   └── config.toml
+│
+├── .github/
+│   └── workflows/
+│       └── ci.yml
 │
 ├── tests/
 │   └── test_pipeline.py
 │
 ├── app.py
 ├── main.py
+├── manage.py
 ├── import_to_sqlite.py
 ├── run_sql_analysis.py
-├── student_perfomance_recovered.db
+├── Dockerfile
+├── Makefile
+├── Procfile
 ├── requirements.txt
 └── README.md
 ```
@@ -122,6 +132,25 @@ python -m pip install -r requirements.txt
 
 ## 7. Running the Project
 
+### Quick Task Runner (`manage.py`)
+
+Run all core tasks (ETL pipeline, SQLite import, SQL analysis, and automated tests) with a single command:
+
+```bash
+python manage.py all
+```
+
+Or run individual tasks easily:
+
+```bash
+python manage.py etl         # Run ETL pipeline (main.py)
+python manage.py db          # Import processed CSVs into SQLite
+python manage.py sql         # Run analytical SQL queries
+python manage.py test        # Run pytest suite
+python manage.py check       # Verify deployment readiness
+python manage.py dashboard   # Launch Streamlit dashboard
+```
+
 ### A. Run Python ETL Pipeline
 
 ```bash
@@ -136,7 +165,7 @@ This executes the data cleaning, transformation, and analytics pipeline.
 python -m pytest tests/ -v
 ```
 
-**Testing Result: 7 tests passed.**
+**Testing Result: 9 tests passed.**
 
 The tests validate:
 
@@ -147,6 +176,7 @@ The tests validate:
 - Incomplete student records.
 - Configurable thresholds.
 - End-to-end pipeline execution.
+- SQLite auto-bootstrap, SQL analysis queries, and Linux-safe deployment paths.
 
 ### C. Run SQL Analysis
 
@@ -154,7 +184,7 @@ The tests validate:
 python run_sql_analysis.py
 ```
 
-This executes analytical queries using the recovered SQLite database.
+This executes analytical queries using the local SQLite database (automatically creating and populating it if needed).
 
 The analysis includes:
 
@@ -176,9 +206,34 @@ Open the dashboard in your browser:
 http://localhost:8501
 ```
 
-The dashboard runs locally on your computer.
+The dashboard runs locally on your computer and automatically generates processed CSVs if they are missing.
 
-## 8. Dashboard Features
+## 8. Deployment
+
+### Streamlit Community Cloud
+
+1. Push this repository to GitHub.
+2. Go to [share.streamlit.io](https://share.streamlit.io) and select **New app**.
+3. Choose the repository, branch `main`, and main file path `app.py`.
+4. Click **Deploy** (dependencies are installed from `requirements.txt`, and `.streamlit/config.toml` configures server settings).
+
+### Docker
+
+Build and run the containerized dashboard:
+
+```bash
+docker build -t student-performance-dashboard .
+docker run --rm -p 8501:8501 student-performance-dashboard
+```
+
+Or using `Makefile`:
+
+```bash
+make docker-build
+make docker-run
+```
+
+## 9. Dashboard Features
 
 The interactive dashboard includes:
 
@@ -204,7 +259,7 @@ The interactive dashboard includes:
 
 The dashboard helps users explore student performance and identify attendance-related concerns.
 
-## 9. Key Insights
+## 10. Key Insights
 
 Based on the processed dataset:
 
@@ -238,7 +293,7 @@ Based on the processed dataset:
 
 English has the highest average marks, while Social Studies has the lowest average marks.
 
-## 10. Database Implementation
+## 11. Database Implementation
 
 The project includes a local SQLite database:
 
@@ -255,7 +310,7 @@ Database integrity was verified successfully.
 
 The project also includes Oracle SQL and PL/SQL scripts for schema creation, analytical queries, and grade calculation.
 
-## 11. Future Improvements
+## 12. Future Improvements
 
 - Add interactive student-level performance trends.
 - Introduce downloadable PDF and Excel reports.
@@ -263,7 +318,7 @@ The project also includes Oracle SQL and PL/SQL scripts for schema creation, ana
 - Integrate a live database connection.
 - Implement predictive analytics for identifying at-risk students.
 
-## 12. Conclusion
+## 13. Conclusion
 
 The Student Performance and Attendance Dashboard demonstrates an end-to-end data analytics workflow, from raw data processing and database analysis to automated testing and interactive visualization.
 

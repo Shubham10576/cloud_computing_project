@@ -255,3 +255,42 @@ def test_end_to_end_pipeline_creates_all_outputs(tmp_path: Path):
     assert subj_summary["max_marks"].max() <= 100.0
     class_kpis = generate_class_kpis(outputs["final_student_report"])
     assert class_kpis["total_students"].sum() == 24
+
+
+def test_sqlite_import_and_sql_analysis_auto_bootstrap(tmp_path: Path):
+    from import_to_sqlite import import_csvs_to_sqlite
+    from run_sql_analysis import run_sql_analysis
+
+    raw_dir = Path(__file__).resolve().parent.parent / "data" / "raw"
+    processed_dir = tmp_path / "processed"
+    db_path = tmp_path / "test_student_performance.db"
+
+    counts = import_csvs_to_sqlite(
+        csv_dir=processed_dir,
+        db_path=db_path,
+        raw_dir=raw_dir,
+        verbose=False,
+    )
+    assert counts == {
+        "class_kpis": 2,
+        "final_student_report": 24,
+        "subject_marks_report": 120,
+        "subject_summary": 5,
+    }
+
+    results = run_sql_analysis(db_path=db_path, verbose=False)
+    assert len(results) == 5
+    assert len(results["1. CLASS-WISE PERFORMANCE"][1]) == 2
+    assert len(results["2. SUBJECT-WISE PERFORMANCE"][1]) == 5
+    assert len(results["3. TOP 10 STUDENTS"][1]) == 10
+    # Includes S123 (missing attendance) plus students below 75%
+    low_att_ids = {row[0] for row in results["4. LOW ATTENDANCE ALERTS"][1]}
+    assert "S123" in low_att_ids
+    assert len(low_att_ids) == 8
+
+
+def test_app_uses_case_sensitive_lowercase_data_dir():
+    app_source = (Path(__file__).resolve().parent.parent / "app.py").read_text(encoding="utf-8")
+    assert '"Data"' not in app_source
+    req_source = (Path(__file__).resolve().parent.parent / "requirements.txt").read_text(encoding="utf-8")
+    assert "streamlit" in req_source.lower()

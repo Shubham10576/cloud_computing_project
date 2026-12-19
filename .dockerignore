@@ -1,0 +1,13 @@
+.git/
+.github/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.db
+*.sqlite
+*.sqlite3
+.streamlit/secrets.toml
+Student_Performance_Dashboard.pbix
+-- SQLite.sql
